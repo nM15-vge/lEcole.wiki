@@ -1,2 +1,1 @@
-[Schema](/assets/l'École.pdf)
-[[/images/l'École.png]]
+<figure><img src="images/l'École.png"></figure>
