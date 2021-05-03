@@ -1,4 +1,4 @@
-## 1. New account creation, log in, log out, and demo login:
+* ## 1. New account creation, log in, log out, and demo login:
 - Users can sign up, log in, and log out.
 - Users can use a demo log in to try the site.
 - Logged in users are directed to their profile page. 
@@ -24,4 +24,4 @@
 ## 5. User Profile Page:
 - Page that displays all the pertinent details of a user.
 - Section:
-
+-- 
