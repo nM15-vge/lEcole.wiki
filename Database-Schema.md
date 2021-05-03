@@ -1,1 +1,1 @@
-![Schema](https://dbdiagram.io/embed/60906221b29a09603d13344c)
+![Schema](assets/l'École.pdf)
