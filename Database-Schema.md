@@ -1,2 +1,2 @@
-<!-- [Schema](/assets/l'École.pdf) -->
-[[l'École.png]]
+[Schema](/assets/l'École.pdf)
+[[/images/l'École.png]]
