@@ -24,4 +24,6 @@
 ## 5. User Profile Page:
 - Page that displays all the pertinent details of a user.
 - Section:
--- 
+> 1. Users notebooks.
+> 2. Recently viewed notes.
+> 3. Resource Links (library).
