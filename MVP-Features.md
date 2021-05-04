@@ -21,7 +21,15 @@
 - Create new notes. 
 - Notes can be shared or private.
 
-## 5. User Profile Page:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+## 5. LibraryLinks:
+   - Add links or update links.
+   - Create new links.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+## 6. User Profile Page:
 - Page that displays all the pertinent details of a user.
 - Section:
   1. Users notebooks.
