@@ -1,1 +1,1 @@
-[[https://github.com/nM15-vge/lEcole/blob/main/images/l'%C3%89cole.png|alt=Schema]]
+[[https://github.com/nM15-vge/lEcole/blob/main/assets/l'%C3%89cole.png|alt=Schema]]
