@@ -3,7 +3,7 @@
 
 1. Login/ Splash Page:
    - Users that aren't login in will be redirected to this page. 
-   - Show a form for log in. 
+   - Show a form to log in. 
 
 ![Splash](https://github.com/nM15-vge/lEcole/blob/main/assets/Splash.png)
 
